@@ -1,73 +1,45 @@
-# React + TypeScript + Vite
+# Otabullayev Shodiyor - Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Ushbu loyiha zamonaviy, futuristik va professional shaxsiy portfolio web-sayti.
 
-Currently, two official plugins are available:
+## Texnologiyalar
+- **React 19** & **TypeScript**
+- **Vite** (Tezkor build v6+)
+- **Tailwind CSS v4** (Zamonaviy dizayn)
+- **Framer Motion** (Animatsiyalar)
+- **Three.js / React Three Fiber** (3D elementlar)
+- **tsparticles** (Orqa fon zarralari)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Loyihani ishga tushirish (Running the Project)
 
-## React Compiler
+Loyihani o'z kompyuteringizda ishga tushirish uchun quyidagi qadamlarni bajaring:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### 1. Kutubxonalarni o'rnatish
+Terminalda loyiha papkasiga kiring va barcha bog'liqliklarni o'rnating:
+```bash
+npm install
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### 2. Dev-serverni ishga tushirish
+Saytni ko'rish va o'zgartirishlar kiritish uchun:
+```bash
+npm run dev
 ```
+Keyin terminalda ko'rsatilgan manzilga (odatda `http://localhost:5173`) kiring.
+
+### 3. Production uchun build qilish
+Saytni serverga yuklashga tayyorlash uchun:
+```bash
+npm run build
+```
+Tayyor kodlar `dist/` papkasida hosil bo'ladi.
+
+## Tuzilishi (Structure)
+- `src/App.tsx` - Asosiy sahifa va kontent.
+- `src/components/Navbar.tsx` - Navigatsiya menyusi.
+- `src/components/TechCanvas.tsx` - 3D shar animatsiyasi.
+- `src/components/ParticleBackground.tsx` - Orqa fondagi particles effekti.
+- `src/index.css` - Tailwind v4 sozlamalari va maxsus stillar.
+
+---
+Designed & Developed by **Jules** for **Otabullayev Shodiyor**.
