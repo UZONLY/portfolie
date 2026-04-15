@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --color-deep-dark: #050505;
+  --color-cyan-vibrant: #00ffff;
+  --color-purple-vibrant: #bc13fe;
+  --color-glass: rgba(255, 255, 255, 0.05);
+}
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: var(--color-deep-dark);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--color-deep-dark);
+  overflow-x: hidden;
+}
+
+.glass {
+  background: var(--color-glass);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.neon-border-cyan {
+  box-shadow: 0 0 10px var(--color-cyan-vibrant), 0 0 20px var(--color-cyan-vibrant);
+  border: 1px solid var(--color-cyan-vibrant);
+}
+
+.neon-text-cyan {
+  text-shadow: 0 0 5px var(--color-cyan-vibrant), 0 0 10px var(--color-cyan-vibrant);
+}
+
+.neon-text-purple {
+  text-shadow: 0 0 5px var(--color-purple-vibrant), 0 0 10px var(--color-purple-vibrant);
+}
+
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 8s linear infinite;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-deep-dark);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-cyan-vibrant);
+}
